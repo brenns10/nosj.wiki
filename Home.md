@@ -92,6 +92,7 @@ Here is an overall list of what functions I'd like to include:
   tokens.
     - First call returns memory requirement.
     - Second call will do the parsing.
+- `json_number_load(json, tokens, index)` - return the number corresponding to a token
 - `json_string_match(json, tokens, index, other_string)` - check if a certain
   token is a string that matches `other_string`.
 - `json_string_load(json, tokens, index, buffer, n)` - load a string into memory
